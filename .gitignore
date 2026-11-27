@@ -1,0 +1,12 @@
+# Local datasets and generated research outputs
+/master_thesis/input/
+/master_thesis/intermediate/
+/master_thesis/output/
+/master_thesis/code/data/
+/master_thesis/code/results/
+/master_thesis/code/frameworks/detect_tandem_clusters
+
+# Local notebook and editor artifacts
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
