@@ -1,5 +1,7 @@
 # Tandem duplication in the oat pangenome
 
+[Read the master's thesis (PDF)](Master-Thesis.pdf)
+
 This thesis project investigates tandem gene duplication across oat lines. It compares synteny-based and hierarchical orthogroup (HOG) frameworks and uses tissue-level RNA-seq expression to study dosage constraint and functional divergence. A downstream case study maps DroughtDB genes to syntenic oat genes.
 
 ## Repository layout
